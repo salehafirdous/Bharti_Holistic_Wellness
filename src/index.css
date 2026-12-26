@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+
+  /* Brand & Clinical Palette (Manipal layout harmony + Dr. Bharti authentic colors) */
+  --color-brand-forest: #0e3b33;
+  --color-brand-forest-dark: #092822;
+  --color-brand-navy: #0b2d48;
+  --color-brand-navy-light: #15456b;
+  --color-brand-teal: #147a74;
+  --color-brand-teal-bright: #19aba7;
+  --color-brand-gold: #c89a3e;
+  --color-brand-gold-light: #e5c67e;
+  --color-brand-cream: #faf8f3;
+  --color-brand-slate: #f4f7f9;
+  --color-brand-border: #e2e8f0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 84px;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    color: #1e293b;
+  }
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+/* Subtle section reveal utility */
+.card-elevated {
+  box-shadow: 0 4px 20px -6px rgba(11, 45, 72, 0.08), 0 1px 3px rgba(11, 45, 72, 0.05);
+}
+
+.card-elevated-hover {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card-elevated-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px -10px rgba(11, 45, 72, 0.14), 0 4px 10px -4px rgba(11, 45, 72, 0.06);
+}
